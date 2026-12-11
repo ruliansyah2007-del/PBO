@@ -1,4 +1,4 @@
-package Pertemuan5;
+package Pertemuan_05;
 
 /**
  * PERTEMUAN 5 - Encapsulation (Concept)

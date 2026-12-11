@@ -1,4 +1,4 @@
-package Pertemuan1;
+package Pertemuan_01;
 
 /**
  * PERTEMUAN 1 - Introduction to Object Oriented Programming

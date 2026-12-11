@@ -1,4 +1,4 @@
-package Pertemuan9;
+package Pertemuan_09;
 
 /**
  * PERTEMUAN 9 - Inheritance Details (Case Study)

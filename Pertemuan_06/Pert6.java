@@ -1,4 +1,4 @@
-package Pertemuan6;
+package Pertemuan_06;
 
 /**
  * PERTEMUAN 6 - Implementation Encapsulation in Case Study

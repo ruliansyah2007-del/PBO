@@ -1,4 +1,4 @@
-package Pertemuan8;
+package Pertemuan_08;
 
 interface Belajar { String belajar(); }
 interface Mengajar { String mengajar(); }

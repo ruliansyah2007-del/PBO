@@ -1,4 +1,4 @@
-package Pertemuan2;
+package Pertemuan_02;
 import java.util.Scanner;
 public class LC2 {
     public static void main(String[] args) {
